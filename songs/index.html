@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPOTIFY CLONE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <ul>
+            <li id="brand">
+                <img src="https://cdn.pixabay.com/photo/2016/10/22/00/15/spotify-1759471_1280.jpg" alt="spotify">
+                Spotify
+            </li>
+            <li>Home</li>
+            <li>About</li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+        <div class="songlist">
+            <h1>Best of NCS - No Copyright Sounds</h1>
+        </div>
+
+        <div class="songItemscontainer">
+            <!-- SONG ITEMS 0 to 8 -->
+            <div class="songItems">
+                <img src="https://hdhindisonglyrics.files.wordpress.com/2016/06/b39c0-mast-magan-pic-song-lyrics-hd-videos.jpg?w=300&h=255&crop=1" alt="1">
+                <span class="songName">Mast Magan</span>
+                <span class="timestamp">
+                    3:43 <i id="0" class="fa-solid fa-circle-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems">
+                <img src="https://static.sociofyme.com/thumb/imgsize-904977,msid-153216688,width-800,height-450,resizemode-1,webp-1/153216688.jpg" alt="2">
+                <span class="songName">Gehra Hua</span>
+                <span class="timestamp">
+                    6:02 <i id="1" class="fa-solid fa-circle-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems">
+                <img src="https://wp-v1.tips.in/wp-content/uploads/2018/08/tips-Jeene-Laga-Hoon-Tops-YouTube-Trends-In-2013.jpg" alt="3">
+                <span class="songName">Jeene Laga Hoon</span>
+                <span class="timestamp">
+                    3:27 <i id="2" class="fa-solid fa-circle-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems">
+                <img src="https://c.saavncdn.com/709/Bol-Do-Na-Zara-Instrumental-Hindi-2018-20181221231527-500x500.jpg" alt="4">
+                <span class="songName">Bol Do Na Zara</span>
+                <span class="timestamp">
+                    5:00 <i id="3" class="fa-solid fa-circle-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBDiw_mExTW633G3otIrJPXWG5NP1FfquN9GJJw7rIV9-Xy3e1xzn3D-Y4rCSBs0j_z93Z69Cx0EqXv-UMVOb2OyAyDE0aKr0jZermI4CpvqZQvB9bUakfHWnZPET5KvBNDzU-Ii1c/s400/Ok-Jaanu-4.jpg" alt="5">
+                <span class="songName">Enna Sona</span>
+                <span class="timestamp">
+                    3:45 <i id="4" class="fa-solid fa-circle-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems">
+                <img src="https://c.saavncdn.com/899/Kabhi-Jo-Badal-Barse-unplugged-Hindi-2015-500x500.jpg" alt="6">
+                <span class="songName">Kabhi Jo Badal Barse</span>
+                <span class="timestamp">
+                    4:14 <i id="5" class="fa-solid fa-circle-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems">
+                <img src="https://c.saavncdn.com/723/Kaun-Tujhe-Instrumental-Hindi-2018-20181221124315-500x500.jpg" alt="7">
+                <span class="songName">Kaun Tujhe</span>
+                <span class="timestamp">
+                    3:35 <i id="6" class="fa-solid fa-circle-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems">
+                <img src="https://c.saavncdn.com/734/Champagne-Talk-Hindi-2022-20221008011951-500x500.jpg" alt="8">
+                <span class="songName">Maan Meri Jaan</span>
+                <span class="timestamp">
+                    4:18 <i id="7" class="fa-solid fa-circle-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems">
+                <img src="https://cdn2.shopclues.com/images1/thumbnails/96544/320/320/143406968-96544685-1548505061.jpg" alt="9">
+                <span class="songName">Zaroori Tha</span>
+                <span class="timestamp">
+                    5:16 <i id="8" class="fa-solid fa-circle-play songItemPlay"></i>
+                </span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM PLAYER -->
+    <div class="bottom">
+        <input type="range" id="myProgressBar" min="0" value="0" max="100">
+        <div class="icons">
+            <i class="fa-solid fa-backward-step fa-2x" id="previous"></i>
+            <i class="fa-solid fa-circle-play fa-2x" id="masterPlay"></i>
+            <i class="fa-solid fa-forward-step fa-2x" id="next"></i>
+        </div>
+        <div class="songInfo">
+            <img src="https://cdn.pixabay.com/animation/2023/10/22/03/31/03-31-40-761_512.gif" width="42" id="gif">
+            Mast Magan
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
